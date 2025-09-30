@@ -1,0 +1,26 @@
+Algoritmo MostrarVetor
+    inicio_algoritmo
+        Declarar
+            Vet[25], i inteiro;
+
+        para i de 0 até 24 passo + 1 faça 
+            escrever ("Digite um valor inteiro");
+            ler (Vet[i]);
+        fimpara;
+        escrever(Vet[i])
+    fim_algoritmo.
+
+
+Algoritmo Mostrar
+    inicio_algoritmo
+    Declarar
+        Mat[5][5], i, j inteiro;
+
+    para i de 0 até 4 passo +1 faça
+        para j de 0 até 4 passo + 1 faça
+            escrever ("digite um valor inteiro");
+            let (Mat[i][j]);
+            escrever(Mat[i][j]);
+        fim para;
+    fim para;
+fim_algoritmo.
